@@ -49,13 +49,15 @@ flowchart TB
 ## 4. Implementación en SystemVerilog
 
 El código fuente del módulo se encuentra en el repositorio:
-[suma_aritmetica_11bits.sv](url)
+
+[suma_aritmetica_11bits.sv](https://github.com/KeeperMitch/Proyect2_DL/blob/main/src/Modulos/Calculo_Suma/suma_aritmetica_11bits.sv)
 
 
 ## 5. Verificación mediante testbench
 
 El archivo de pruebas se encuentra en el repositorio:
-[suma_aritmetica_8bits_tb.sv](url)
+
+[suma_aritmetica_8bits_tb.sv](https://github.com/KeeperMitch/Proyect2_DL/blob/main/src/Principal/sim/suma_aritmetica_8bits_tb.sv)
 
 
 ## 6. Créditos
