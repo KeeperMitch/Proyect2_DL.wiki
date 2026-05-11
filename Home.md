@@ -3,3 +3,7 @@ El desarrollo del proyecto se llevó a cabo mediante una metodología mixta: las
 #### Enlace al README grupal: 
 
 [Py02DispSec](https://github.com/Andy2335/Py02DispSec)[Py02DispSec](https://github.com/Andy2335/Py02DispSec)
+
+### Montaje físico
+<img width="1000" src="https://github.com/user-attachments/assets/71c14852-502a-451e-a3de-1c22f4647057" />
+
