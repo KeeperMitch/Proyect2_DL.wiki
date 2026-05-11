@@ -352,4 +352,4 @@ control esperadas para cada estado.
 ## 9. Créditos
 
 El diseño, implementación y verificación de este subsistema fue realizado por
-**Andy** ([@Andy2335](https://github.com/Andy2335)).
+**Mariana Solano** ([Mariana0500](https://github.com/Mariana0500))).
